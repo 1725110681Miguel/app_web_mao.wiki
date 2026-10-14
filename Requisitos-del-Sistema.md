@@ -1,2 +1,2 @@
 ## El ¿Qué necesitamos en general?
-Necesitamos que la página web esté subida a internet para que funcione las 24 horas, que se pueda abrir tanto en celulares como en computadoras sin verse fea, y necesitamos espacio en un servidor para guardar todas las fotos que suban los adoptantes.
+Necesitamos que la página web esté subida a internet para que funcione las 24 horas, que se pueda abrir tanto en celulares como en computadoras sin verse fea, y necesitamos espacio en un servidor para guardar todas las fotos que suban los adoptantes y los anunciantes.
